@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: monster01-death
+  m_EditorClassIdentifier: 
+  frameDuration: 0.017
+  sprites:
+  - {fileID: -2563950080941537932, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 2807245052118375621, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5161133303852101979, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7401368440669410877, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5320211958507618978, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 244737800278150954, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -6457477128898147228, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4093800678074908286, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5794595485684956750, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2306329708108653610, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7889492699419553413, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 5053550771503814049, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 423745228309961402, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4168863777250368377, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

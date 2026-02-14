@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78f461779bd4d264daa85037851aa3dd, type: 3}
+  m_Name: Boss00
+  m_EditorClassIdentifier: 
+  maxForceMin: 0.35
+  maxForceMax: 0.7
+  maxSpeedMin: 7.5
+  maxSpeedMax: 8
+  separationRadius: 0.4
+  separationGroup: 2
+  separationGroups: 3
+  intrinsicSeparationWeight: 0.15
+  intrinsicAvoidanceWeight: 2
+  life: 5000
+  scale: 4.5
+  damage: 3.5
+  collisionScale: {x: 0.5, y: 0.7}
+  stopOnIdle: 0
+  shadow: {fileID: 11400000, guid: fc6c524612db9324c950b66b714a03dd, type: 2}
+  shadowScale: {x: 2, y: 2}
+  shadowOffset: {x: 0, y: -0.25, z: 100}
+  states:
+  - state: 0
+    animation: {fileID: 11400000, guid: ecd7fa5c1dae6ef46ac49f1f6071bbb9, type: 2}
+    duration: 0.5
+  - state: 1
+    animation: {fileID: 11400000, guid: 531e8adf5f8e3db4296a9e9ca1993282, type: 2}
+    duration: -2
+  - state: 2
+    animation: {fileID: 11400000, guid: 3ecf89b6c89486d40a0bb1070647ca9e, type: 2}
+    duration: -1
+  - state: 3
+    animation: {fileID: 11400000, guid: 35d9db5d72ac0964280743633c5f11ea, type: 2}
+    duration: -1
+  shootOffsetY: 0.5
+  projectiles:
+  - projectile: {fileID: 11400000, guid: d65cbb2af8ff7b24fb6b9ed5de33ac2b, type: 2}
+    probability: 0.3
+    shotDistance: 0
+  - projectile: {fileID: 11400000, guid: 9b29b94b2f31f6c46ac461a5abc1291c, type: 2}
+    probability: 1
+    shotDistance: 15

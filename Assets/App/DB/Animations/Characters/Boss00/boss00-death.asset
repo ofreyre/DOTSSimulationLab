@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: boss00-death
+  m_EditorClassIdentifier: 
+  frameDuration: 0.1
+  sprites:
+  - {fileID: -7885895903614890281, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7004053403711850519, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1855786330384092811, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2308190763678261321, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4043390485327264730, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1851959169313997889, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4957970040038219493, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 5843310219101942722, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -7946358912888737497, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1525757195413944992, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 5237463435322770128, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6071841697956427111, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

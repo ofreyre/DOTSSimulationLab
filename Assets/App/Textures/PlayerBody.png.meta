@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: 56e71c5caa6b2654b84eaeb1b75c01fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3166533520430183294
+    second: PlayerBody_0
+  - first:
+      213: 2811349681328607900
+    second: PlayerBody_1
+  - first:
+      213: -5517175824548613372
+    second: PlayerBody_2
+  - first:
+      213: -879216121860425213
+    second: PlayerBody_3
+  - first:
+      213: 5634850859325323487
+    second: PlayerBody_4
+  - first:
+      213: -9139438624326722711
+    second: PlayerBody_5
+  - first:
+      213: 973027431726748044
+    second: PlayerBody_6
+  - first:
+      213: 4971064294783169420
+    second: PlayerBody_7
+  - first:
+      213: -1256637689382227533
+    second: PlayerBody_8
+  - first:
+      213: 1756201892442995428
+    second: PlayerBody_9
+  - first:
+      213: -6825180909846376151
+    second: PlayerBody_10
+  - first:
+      213: 6836849547392123742
+    second: PlayerBody_11
+  - first:
+      213: -3148297713170131637
+    second: PlayerBody_12
+  - first:
+      213: -6724771148677803998
+    second: PlayerBody_13
+  - first:
+      213: -2011649842719333965
+    second: PlayerBody_14
+  - first:
+      213: 5707568998267188637
+    second: PlayerBody_15
+  - first:
+      213: -4677390292890523585
+    second: PlayerBody_16
+  - first:
+      213: -3582629244627596842
+    second: PlayerBody_0
+  - first:
+      213: 9089584510168584164
+    second: PlayerBody_1
+  - first:
+      213: 8781062797307006847
+    second: PlayerBody_2
+  - first:
+      213: -5584994851381494818
+    second: PlayerBody_3
+  - first:
+      213: -7030520620666834914
+    second: PlayerBody_4
+  - first:
+      213: -213284529551592369
+    second: PlayerBody_5
+  - first:
+      213: 4177178757448004371
+    second: PlayerBody_6
+  - first:
+      213: 8401404667873283098
+    second: PlayerBody_7
+  - first:
+      213: 591518250012941014
+    second: PlayerBody_8
+  - first:
+      213: -4867243700389572074
+    second: PlayerBody_9
+  - first:
+      213: -1035297488790667677
+    second: PlayerBody_10
+  - first:
+      213: 1690071022398842308
+    second: PlayerBody_11
+  - first:
+      213: -1844731975676745790
+    second: PlayerBody_12
+  - first:
+      213: 316448268239257008
+    second: PlayerBody_13
+  - first:
+      213: -4698447849517392578
+    second: PlayerBody_14
+  - first:
+      213: -9104082041773249294
+    second: PlayerBody_15
+  - first:
+      213: -5661754644810517265
+    second: PlayerBody_16
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerBody_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d9cb000fa1f74ec0800000000000000
+      internalID: -3582629244627596842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 225
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4efcd7c04f0b42e70800000000000000
+      internalID: 9089584510168584164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 225
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7fc1ef071a9cd970800000000000000
+      internalID: 8781062797307006847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 225
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb3503f5cc1e72b0800000000000000
+      internalID: -5584994851381494818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_4
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 225
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10381baeb29e6e90800000000000000
+      internalID: -7030520620666834914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f44bdf3b9d24a0df0800000000000000
+      internalID: -213284529551592369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_6
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 150
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313fef0c2f158f930800000000000000
+      internalID: 4177178757448004371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_7
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 150
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c45ea6809c79470800000000000000
+      internalID: 8401404667873283098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_8
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 150
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da9e22e6be753800800000000000000
+      internalID: 591518250012941014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_9
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 150
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 612950b64a3147cb0800000000000000
+      internalID: -4867243700389572074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 75
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e37cf4b62e1a1f0800000000000000
+      internalID: -1035297488790667677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 75
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5a347f3a6547710800000000000000
+      internalID: 1690071022398842308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_12
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 75
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c7abfbba023666e0800000000000000
+      internalID: -1844731975676745790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_13
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 75
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd303af500446400800000000000000
+      internalID: 316448268239257008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_14
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 75
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d51d50392cbceb0800000000000000
+      internalID: -4698447849517392578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fca7165e9dc7a180800000000000000
+      internalID: -9104082041773249294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBody_16
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe4b6a6d5286d61b0800000000000000
+      internalID: -5661754644810517265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

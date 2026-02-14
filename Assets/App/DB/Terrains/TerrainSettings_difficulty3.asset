@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d0ccf6f87aacfe47b4f790cfcb0f949, type: 3}
+  m_Name: TerrainSettings_difficulty3
+  m_EditorClassIdentifier: 
+  m_mapPower_2: 9
+  m_tiles:
+  - {fileID: 8074338581418846440, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: 4519664136019108208, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -6337999885091750218, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -5779282676337348671, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -1238933728272178944, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -4637172546458061636, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: 1404196382344981941, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -6537453368205885854, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -3932762474534642510, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -38647862416911262, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: 9158922217335370285, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -2913927307954446974, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -8314697479797604436, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -8560909203809222747, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: -2860982009417361707, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  - {fileID: 833101472512629755, guid: 739eb37dff1bb514a82341ffca00705d, type: 3}
+  m_material: {fileID: 2100000, guid: 330c4726347fba64ea2a05a3f0044f6a, type: 2}
+  m_grassProb: 0.42
+  m_bkgSprites:
+  - {fileID: -3541937775272680335, guid: da78bd09882277d478baf510a151100a, type: 3}
+  - {fileID: 1112448815314468443, guid: da78bd09882277d478baf510a151100a, type: 3}
+  - {fileID: -2034798600741116713, guid: da78bd09882277d478baf510a151100a, type: 3}
+  - {fileID: -8521886715542397674, guid: da78bd09882277d478baf510a151100a, type: 3}
+  m_bkgMaterial: {fileID: 2100000, guid: 6a74c8d17506ee14fa24425b0642f1cd, type: 2}
+  m_bkgLength: 8
+  m_projectilesCenter: {x: 250, y: 250, z: 0}
+  m_projectilesRadius: 14
+  m_projectilesMargin: 4
+  m_lifesCenter: {x: 100, y: 100, z: 0}
+  m_lifesRadius: 20
+  m_lifesMargin: 6
+  m_speedsCenter: {x: 400, y: 400, z: 0}
+  m_speedsRadius: 14
+  m_speedsMargin: 4
+  m_noTreeFactor: 1.5
+  m_margin: 20
+  m_density: 3
+  SideLength: 513
+  BKGSideLength: 64
+  TerrainBkgCount: 4096
+  MapTilesCount: 263169
+  TerrainCount: 263169

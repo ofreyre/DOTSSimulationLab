@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90fb37baebd61904890c517539a5885c, type: 3}
+  m_Name: SimpleNPC02
+  m_EditorClassIdentifier: 
+  maxForceMin: 0.2
+  maxForceMax: 0.4
+  maxSpeedMin: 4
+  maxSpeedMax: 4.4
+  separationRadius: 0.4
+  separationGroup: 1
+  separationGroups: 1
+  intrinsicSeparationWeight: 0.101
+  intrinsicAvoidanceWeight: 0
+  life: 2
+  scale: 3.34
+  damage: 0.9
+  collisionScale: {x: 0.8, y: 0.7}
+  animation: {fileID: 11400000, guid: ed01198901bcef849ac47319cbd99d88, type: 2}
+  shadow: {fileID: 11400000, guid: fc6c524612db9324c950b66b714a03dd, type: 2}
+  shadowScale: {x: 1, y: 1.2}
+  shadowOffset: {x: 0, y: -0.25, z: 100}

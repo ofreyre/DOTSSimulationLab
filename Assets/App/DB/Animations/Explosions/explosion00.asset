@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: explosion00
+  m_EditorClassIdentifier: 
+  frameDuration: 0.04
+  sprites:
+  - {fileID: -2011401180012244705, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -7736605383917783023, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5277648536858591496, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

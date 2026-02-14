@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: monster04-death
+  m_EditorClassIdentifier: 
+  frameDuration: 0.02
+  sprites:
+  - {fileID: -2378278047469757931, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4676794589603226319, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 491781214269697578, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7230850508892813128, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6556194717986174424, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -712097673875867160, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4486867593660354558, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

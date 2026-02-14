@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: player-walk-body
+  m_EditorClassIdentifier: 
+  frameDuration: 0.015
+  sprites:
+  - {fileID: -3166533520430183294, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 2811349681328607900, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -5517175824548613372, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -879216121860425213, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 5634850859325323487, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -9139438624326722711, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 973027431726748044, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 4971064294783169420, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -1256637689382227533, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 1756201892442995428, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -6825180909846376151, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 6836849547392123742, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -3148297713170131637, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -6724771148677803998, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -2011649842719333965, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: 5707568998267188637, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}
+  - {fileID: -4677390292890523585, guid: 56e71c5caa6b2654b84eaeb1b75c01fc, type: 3}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: NPCshadow
+  m_EditorClassIdentifier: 
+  frameDuration: 0
+  sprites:
+  - {fileID: -5829096311968264251, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2793715453977804206, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6034499822189832291, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4204415442552589921, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 2273839993112150349, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 2889941249514128684, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -7870908506164114936, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6558505619742883156, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5546931472696153333, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3224445187090566522, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3629791702907251482, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3779583960798584728, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -1991259522393019713, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -7718292898928474562, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7017485721797549292, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2974928809063111290, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

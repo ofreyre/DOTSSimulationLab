@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4fd3c4556b8f944298a54fc2901f4e2, type: 3}
+  m_Name: Projectile04
+  m_EditorClassIdentifier: 
+  lifeTime: 1.8
+  speed: 20
+  damage: 6
+  circleCollider: 0.3
+  life: 10
+  cooldown: 0.05
+  scale: 3
+  animation: {fileID: 11400000, guid: 2d9723d5a6804f641a3b80701da01b5f, type: 2}
+  explosion: {fileID: 11400000, guid: 9d7f1cc5d769fb747a28d5b7d3550e58, type: 2}
+  soundFX: {fileID: 8300000, guid: e87ea12933dd29c47bb9b1d5c8909dec, type: 3}
+  addToAudioManager: 0
+  icon: {fileID: 1905224530234449875, guid: 968842a35e5d5cc49814574585daf95e, type: 3}

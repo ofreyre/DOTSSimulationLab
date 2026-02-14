@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: simpleMonster03
+  m_EditorClassIdentifier: 
+  frameDuration: 0.015
+  sprites:
+  - {fileID: -501840387380375004, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3922852778070159855, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7470409513728266449, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2960909780629016662, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -1714321372083326097, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3368314256166142504, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7586870341804016921, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2740854279382444933, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5632366440341183773, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 5378218114123132851, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -6766129648583673, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3974644120549204985, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4895126742831764274, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8594604455020865452, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -7063884823384404734, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7677680854809871175, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 2485313861274680191, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

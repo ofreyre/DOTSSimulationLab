@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: monster06-idle
+  m_EditorClassIdentifier: 
+  frameDuration: 0.02
+  sprites:
+  - {fileID: 3388068499807125581, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1334348351556801616, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4738989207839759790, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1536664690351799171, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4710129185252804384, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4611654374024788910, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4180307976196122099, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -9133745863563264949, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5184838246946968489, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

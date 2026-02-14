@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78f461779bd4d264daa85037851aa3dd, type: 3}
+  m_Name: NPC04
+  m_EditorClassIdentifier: 
+  maxForceMin: 0.3
+  maxForceMax: 0.6
+  maxSpeedMin: 6
+  maxSpeedMax: 6.4
+  separationRadius: 0.3
+  separationGroup: 1
+  separationGroups: 1
+  intrinsicSeparationWeight: 0.18
+  intrinsicAvoidanceWeight: 1.2
+  life: 50
+  scale: 3
+  damage: 2.9
+  collisionScale: {x: 0.7, y: 0.8}
+  stopOnIdle: 0
+  shadow: {fileID: 11400000, guid: fc6c524612db9324c950b66b714a03dd, type: 2}
+  shadowScale: {x: 1, y: 1.2}
+  shadowOffset: {x: 0, y: -0.25, z: 100}
+  states:
+  - state: 0
+    animation: {fileID: 11400000, guid: 0efe55e952ab3824fa6eac890b278b1e, type: 2}
+    duration: 1.4
+  - state: 1
+    animation: {fileID: 11400000, guid: c46cdd64454c7df48adb0d7cc6212d0c, type: 2}
+    duration: -2
+  - state: 2
+    animation: {fileID: 11400000, guid: aab7ec0438c115e4bae921fa830a00bf, type: 2}
+    duration: -1
+  - state: 3
+    animation: {fileID: 11400000, guid: 2c93ed096abd0af4d899a20f94856927, type: 2}
+    duration: -1
+  shootOffsetY: 0.5
+  projectiles:
+  - projectile: {fileID: 11400000, guid: 9cd2e04668a7d7f469e0195535b03edb, type: 2}
+    probability: 1
+    shotDistance: 0

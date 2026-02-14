@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: da5565451f7f17846bbc6deded6cfeaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1252243683051303324
+    second: projectile02-0
+  - first:
+      213: 6781167332700664777
+    second: projectile02-1
+  - first:
+      213: -3548031942192175384
+    second: projectile00-0
+  - first:
+      213: 4206860055589038045
+    second: projectile00-1
+  - first:
+      213: 2013881728091588454
+    second: projectile00-2
+  - first:
+      213: -3893359675434764019
+    second: projectile01-1
+  - first:
+      213: -6279456895065661009
+    second: projectile01-2
+  - first:
+      213: 6785065089883377421
+    second: projectile03-0
+  - first:
+      213: 6619314781488728338
+    second: projectile03-1
+  - first:
+      213: 6463688918236817238
+    second: projectile03-2
+  - first:
+      213: -6102721541703170594
+    second: projectile03-3
+  - first:
+      213: 1974305618712107388
+    second: projectile04-1
+  - first:
+      213: 8776443168859238606
+    second: explosion01-3
+  - first:
+      213: -3785512981352810796
+    second: explosion01-6
+  - first:
+      213: -3628530191092909164
+    second: explosion02-4
+  - first:
+      213: 8390740942291043251
+    second: explosion02-5
+  - first:
+      213: -5088302691899321760
+    second: explosion02-6
+  - first:
+      213: -1044620298981289580
+    second: explosion02-7
+  - first:
+      213: -67856217886510048
+    second: explosion00-0
+  - first:
+      213: 1973350318732348030
+    second: explosion00-1
+  - first:
+      213: 2680770668749999154
+    second: Projectiles_42
+  - first:
+      213: 4430833295311641142
+    second: Projectiles_44
+  - first:
+      213: 4737275558366491924
+    second: Projectiles_45
+  - first:
+      213: 7010397363330117603
+    second: Projectiles_46
+  - first:
+      213: 6471135353210243972
+    second: Projectiles_47
+  - first:
+      213: -8102953953040184807
+    second: Projectiles_49
+  - first:
+      213: -167658336504927129
+    second: Projectiles_50
+  - first:
+      213: -3782291721686710910
+    second: Projectiles_51
+  - first:
+      213: -783711196191574285
+    second: Projectiles_52
+  - first:
+      213: 8500826546645435943
+    second: Projectiles_53
+  - first:
+      213: -7052686184925263541
+    second: Projectiles_54
+  - first:
+      213: 4994944508864827613
+    second: Projectiles_55
+  - first:
+      213: 7161259258974974020
+    second: Projectiles_56
+  - first:
+      213: 482117408195429716
+    second: Projectiles_57
+  - first:
+      213: -8901132953901400191
+    second: Projectiles_58
+  - first:
+      213: -8179881623770385752
+    second: Projectiles_59
+  - first:
+      213: 208037081697269279
+    second: Projectiles_60
+  - first:
+      213: 4601659813547332939
+    second: Projectiles_61
+  - first:
+      213: -8406737349817444012
+    second: Projectiles_62
+  - first:
+      213: 8474943749400952907
+    second: Projectiles_63
+  - first:
+      213: 7986331934349010764
+    second: Projectiles_64
+  - first:
+      213: 7373798329416164913
+    second: Projectiles_65
+  - first:
+      213: -566369282858306519
+    second: Projectiles_66
+  - first:
+      213: 2800807928501418699
+    second: Projectiles_67
+  - first:
+      213: -4580146865918687515
+    second: Projectiles_68
+  - first:
+      213: 3312424828676687897
+    second: Projectiles_69
+  - first:
+      213: 1362369132515615283
+    second: Projectiles_70
+  - first:
+      213: -6944814137419211805
+    second: Projectiles_71
+  - first:
+      213: -2546388939089435181
+    second: Projectiles_72
+  - first:
+      213: -5234792661718088489
+    second: Projectiles_73
+  - first:
+      213: -4381629899046093124
+    second: Projectiles_74
+  - first:
+      213: 2505024643139293510
+    second: Projectiles_75
+  - first:
+      213: -5404080676413451202
+    second: Projectiles_76
+  - first:
+      213: 3863132763714562636
+    second: Projectiles_77
+  - first:
+      213: 1918158032139047859
+    second: Projectiles_78
+  - first:
+      213: 8336289435015961352
+    second: Projectiles_79
+  - first:
+      213: -2262715817193227479
+    second: Projectiles_80
+  - first:
+      213: -410839025277612588
+    second: Projectiles_81
+  - first:
+      213: 2310858833314544696
+    second: Projectiles_82
+  - first:
+      213: -3253126978062362735
+    second: Projectiles_83
+  - first:
+      213: -3757572897185468655
+    second: Projectiles_84
+  - first:
+      213: -4732959640966278553
+    second: Projectiles_85
+  - first:
+      213: -9122656278402877685
+    second: Projectiles_86
+  - first:
+      213: -5865610351968419784
+    second: Projectiles_87
+  - first:
+      213: 4213205734308408191
+    second: Projectiles_88
+  - first:
+      213: -9172313045627705365
+    second: Projectiles_89
+  - first:
+      213: -4270058697637447225
+    second: Projectiles_90
+  - first:
+      213: -2049411296639910252
+    second: Projectiles_91
+  - first:
+      213: 1504300790986461490
+    second: Projectiles_92
+  - first:
+      213: 1333151627450667207
+    second: Projectiles_93
+  - first:
+      213: -779810422134871263
+    second: Projectiles_94
+  - first:
+      213: 1185591532369296224
+    second: Projectiles_95
+  - first:
+      213: 3631082622306914195
+    second: Projectiles_96
+  - first:
+      213: 6521435982696996188
+    second: Projectiles_97
+  - first:
+      213: -8694956978413758341
+    second: Projectiles_98
+  - first:
+      213: 8063172014301532765
+    second: Projectiles_99
+  - first:
+      213: 1177019008694323736
+    second: Projectiles_100
+  - first:
+      213: -2091151273802109994
+    second: Projectiles_101
+  - first:
+      213: 1038950101957545300
+    second: projectile05-0
+  - first:
+      213: -2911000514382893258
+    second: projectile05-1
+  - first:
+      213: 4083746226804174687
+    second: projectile05-2
+  - first:
+      213: -990409885780058261
+    second: projectile04-0
+  - first:
+      213: -5847730298496815953
+    second: projectile04-2
+  - first:
+      213: 2572800625113070400
+    second: explosion01-0
+  - first:
+      213: -8475963276937713278
+    second: explosion01-1
+  - first:
+      213: 1531209870972419401
+    second: explosion01-2
+  - first:
+      213: -605501773843889733
+    second: explosion01-4
+  - first:
+      213: -7772977695470679484
+    second: explosion01-5
+  - first:
+      213: 3672987151333342326
+    second: explosion02-0
+  - first:
+      213: 1828798306018832953
+    second: explosion02-1
+  - first:
+      213: -7609495943296028899
+    second: explosion02-2
+  - first:
+      213: 5456033187232647332
+    second: explosion02-3
+  - first:
+      213: -5505376001038459562
+    second: explosion00-2
+  - first:
+      213: 1252243683051303324
+    second: projectile02-0
+  - first:
+      213: 6781167332700664777
+    second: projectile02-1
+  - first:
+      213: -3548031942192175384
+    second: projectile00-0
+  - first:
+      213: 4206860055589038045
+    second: projectile00-01
+  - first:
+      213: 2013881728091588454
+    second: projectile00-02
+  - first:
+      213: -3893359675434764019
+    second: projectile01-0
+  - first:
+      213: -6279456895065661009
+    second: projectile01-1
+  - first:
+      213: 6785065089883377421
+    second: projectile03-0
+  - first:
+      213: 6619314781488728338
+    second: projectile03-1
+  - first:
+      213: 6463688918236817238
+    second: projectile03-2
+  - first:
+      213: -6102721541703170594
+    second: projectile03-3
+  - first:
+      213: -7298431871742164925
+    second: projectile05-0
+  - first:
+      213: -3060189988326637263
+    second: projectile05-1
+  - first:
+      213: -5756113127150281415
+    second: projectile05-2
+  - first:
+      213: 1806328813143814506
+    second: projectile04-0
+  - first:
+      213: 1974305618712107388
+    second: projectile04-1
+  - first:
+      213: 7082447657402343466
+    second: projectile04-2
+  - first:
+      213: 6826915659311484448
+    second: projectile02-0
+  - first:
+      213: 3210309972533090509
+    second: projectile02-1
+  - first:
+      213: -4808288582578155506
+    second: projectile00-0
+  - first:
+      213: 1445837831257106839
+    second: projectile00-1
+  - first:
+      213: -4457225030369887007
+    second: projectile00-2
+  - first:
+      213: -3893359675434764019
+    second: projectile01-0
+  - first:
+      213: -6279456895065661009
+    second: projectile01-1
+  - first:
+      213: -3000595498487265626
+    second: projectile03-0
+  - first:
+      213: -8536813166577386327
+    second: projectile03-1
+  - first:
+      213: -8825967673718404820
+    second: projectile03-2
+  - first:
+      213: -1772772384320566449
+    second: projectile03-3
+  - first:
+      213: -7298431871742164925
+    second: projectile05-0
+  - first:
+      213: -3060189988326637263
+    second: projectile05-1
+  - first:
+      213: -5756113127150281415
+    second: projectile05-2
+  - first:
+      213: 1806328813143814506
+    second: projectile04-0
+  - first:
+      213: 1974305618712107388
+    second: projectile04-1
+  - first:
+      213: 7082447657402343466
+    second: projectile04-2
+  - first:
+      213: 3479081744765220556
+    second: projectile06-0
+  - first:
+      213: 2045186359979343058
+    second: projectile06-1
+  - first:
+      213: 867990508093101272
+    second: projectile06-2
+  - first:
+      213: 8776443168859238606
+    second: projectile06-3
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: projectile01-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0971eac00208f9c0800000000000000
+      internalID: -3893359675434764019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile01-1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 191
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa1eb335933ead8a0800000000000000
+      internalID: -6279456895065661009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile05-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3404b63a1e2c6ba90800000000000000
+      internalID: -7298431871742164925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile05-1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 150
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13185905b650885d0800000000000000
+      internalID: -3060189988326637263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile05-2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 150
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d9e39ab9d2e10b0800000000000000
+      internalID: -5756113127150281415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile04-0
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 177
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a617df63c7e511910800000000000000
+      internalID: 1806328813143814506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile04-1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 177
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c799469ff74266b10800000000000000
+      internalID: 1974305618712107388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile04-2
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 177
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20a3c7be98e94260800000000000000
+      internalID: 7082447657402343466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile02-0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 221
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e00d02f931ebe50800000000000000
+      internalID: 6826915659311484448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile02-1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 221
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc89abb39ef4d8c20800000000000000
+      internalID: 3210309972533090509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile00-0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 234
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00dcd17207854db0800000000000000
+      internalID: -4808288582578155506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile00-1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 234
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 799a6eed8d5a01410800000000000000
+      internalID: 1445837831257106839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile00-2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 234
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ecb2d44371c422c0800000000000000
+      internalID: -4457225030369887007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile03-0
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 203
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a6c70eba4ebb56d0800000000000000
+      internalID: -3000595498487265626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile03-1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 203
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9acf64ca7a5278980800000000000000
+      internalID: -8536813166577386327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile03-2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 203
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c290fe8a92dd38580800000000000000
+      internalID: -8825967673718404820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile03-3
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 203
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b43f4b8e8d567e0800000000000000
+      internalID: -1772772384320566449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile06-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 97
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc6f645f96e284030800000000000000
+      internalID: 3479081744765220556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile06-1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 102
+        width: 106
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcfa069826f16c10800000000000000
+      internalID: 2045186359979343058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile06-2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 95
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d4dc4fa4c8bb0c00800000000000000
+      internalID: 867990508093101272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: projectile06-3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 54
+        width: 106
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec0324fff803cc970800000000000000
+      internalID: 8776443168859238606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 35a34463bb2705d45a064af47b3bb922
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37c529f1862571e40b46bdb0799007d0, type: 3}
+  m_Name: GameDB_demo
+  m_EditorClassIdentifier: 
+  m_difficultyFactors:
+  - playerSpeed: 1
+    enemySpeed: 0.8
+    enemyLife: 0.7
+    enemyDamage: 0.8
+  - playerSpeed: 1.2
+    enemySpeed: 1
+    enemyLife: 0.8
+    enemyDamage: 0.9
+  - playerSpeed: 1.4
+    enemySpeed: 1.2
+    enemyLife: 1
+    enemyDamage: 1.1
+  m_player: {fileID: 11400000, guid: 70a894030e1094144b12179ee5869dc8, type: 2}
+  m_CollidableSettings:
+  - {fileID: 11400000, guid: 74dfdbbedf566354cb21b1811654b686, type: 2}
+  - {fileID: 11400000, guid: b79fea005bfa289489fc042aeb744cc6, type: 2}
+  - {fileID: 11400000, guid: 6c49c75d23a57b24780220a908c50029, type: 2}
+  - {fileID: 11400000, guid: c1011c120cc68344c91964b19805ac2f, type: 2}
+  m_NonCollidableSettings:
+  - {fileID: 11400000, guid: 8f8d511d10096fc4eb5d54ef8c1a648b, type: 2}
+  - {fileID: 11400000, guid: a6931bbd2528e9143b4fc45396ea2a7f, type: 2}
+  - {fileID: 11400000, guid: 4544f47bee636e84bb0497332a2f70cd, type: 2}
+  - {fileID: 11400000, guid: 30b1babf2b323c54195e6c2794b82139, type: 2}
+  - {fileID: 11400000, guid: a02b783e1c7c66c4c88e704e02b3a9b7, type: 2}
+  - {fileID: 11400000, guid: f307e4beeca02774daa0c7da6b1ad817, type: 2}
+  m_FloorSettings:
+  - {fileID: 11400000, guid: b7f8eb36ae4a9b24ea6ee8986e539b57, type: 2}
+  - {fileID: 11400000, guid: 69db1cab7d8c94d419af920b3b6e4ceb, type: 2}
+  m_hordes:
+  - {fileID: 11400000, guid: dad54b173effeda4984e4a31fd41d647, type: 2}
+  - {fileID: 11400000, guid: 575a9e5d69a0c1a45936764e7fe25a78, type: 2}
+  - {fileID: 11400000, guid: be2af8cf91f366445a1f5f89439207bf, type: 2}
+  - {fileID: 11400000, guid: 3fba7d6eb105add4487aa75fa2174946, type: 2}
+  - {fileID: 11400000, guid: 358b9d89a5aca5040b7f855967c6d4d7, type: 2}
+  m_circleSprite: {fileID: 21300000, guid: 99a12080866899b47b893bea7568b383, type: 3}
+  m_circleScale: 3
+  m_verticalMeshMaterial: {fileID: 2100000, guid: 48c602adc828c994598f9f52e6f7cad4,
+    type: 2}
+  m_projectileMeshMaterial: {fileID: 2100000, guid: 89fc2762a83ddf04fbc8544f45795606,
+    type: 2}
+  m_playerBodyMaterial: {fileID: 2100000, guid: 64f7cabeb1589664cbb2131926c563d4,
+    type: 2}
+  m_cursorMaterial: {fileID: 2100000, guid: ae7707a75679331438d087ae56154190, type: 2}

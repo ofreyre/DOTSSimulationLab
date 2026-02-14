@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: monster05-attack
+  m_EditorClassIdentifier: 
+  frameDuration: 0.015
+  sprites:
+  - {fileID: 364911548420210804, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -1572168279870838710, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5749757126000035726, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 8190559414518023658, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 8805331722651297395, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 2695535818504448230, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2375949077489356127, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6545709168159321778, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -3255622209755376564, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4489406281181039385, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 8339947630568891908, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -180675387727322036, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 5654561169955898775, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -2688145418594966660, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -450153599468817315, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5776248611427626822, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -9189420438570234308, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: boss00-attack
+  m_EditorClassIdentifier: 
+  frameDuration: 0.04
+  sprites:
+  - {fileID: 7861297739829881777, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1461973554102172404, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8513476716647515484, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -3148897238519720898, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4895522123310848992, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4150554924588219023, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6657032613075377869, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8723988106632616372, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -3002716923994493201, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8062933223866541364, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -1612697344733357221, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 8223142147954149617, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 7330841330722731766, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

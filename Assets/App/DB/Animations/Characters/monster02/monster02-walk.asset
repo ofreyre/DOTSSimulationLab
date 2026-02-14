@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: monster02-walk
+  m_EditorClassIdentifier: 
+  frameDuration: 0.016
+  sprites:
+  - {fileID: -3846819733707171872, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6168543079409052450, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 5372572914042607313, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4305884406523605237, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 3244379875985269505, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4675374380018934333, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 744649690578195339, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 1220388535489317146, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4485323166284375640, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -6075645095610935871, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 8698346974565586745, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4857112838519645538, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8590710381584562438, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -6040505343168093937, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 60878615885941238, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -1998937092873019545, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

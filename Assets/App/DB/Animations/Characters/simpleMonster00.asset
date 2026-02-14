@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c034bc4384538bb4db53759a0de7e2ca, type: 3}
+  m_Name: simpleMonster00
+  m_EditorClassIdentifier: 
+  frameDuration: 0.015
+  sprites:
+  - {fileID: 7480639098082073457, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4888895884731856107, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8404451856892215815, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 57365866442116020, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 2807314771408455767, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6429045156797308374, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -5590468330269787978, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6907816445241607966, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4201159018207762431, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -1797300893052967978, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -3825407265679383413, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -8970596900983452827, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -532960962129546369, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -479236782097018826, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -4791017427084006217, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 4769413903677429357, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 6440628458277568191, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: -7424387843487759793, guid: 30028e96cffd639439bf488c8467bffd, type: 3}
+  - {fileID: 651816595902088185, guid: 30028e96cffd639439bf488c8467bffd, type: 3}

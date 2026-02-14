@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed70f6fab24843640b73d92c894c90f8, type: 3}
+  m_Name: explosion03
+  m_EditorClassIdentifier: 
+  animation: {fileID: 11400000, guid: 5fd300494ef09ce48968d80e86f49730, type: 2}
+  soundFX: {fileID: 8300000, guid: 67dd155f66a06a34ca96f9511ac12170, type: 3}
+  scale: 6
